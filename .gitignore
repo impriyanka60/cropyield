@@ -1,0 +1,18 @@
+# Jupyter Notebook temporary checkpoints
+.ipynb_checkpoints/
+
+# System / OS files
+.DS_Store
+Thumbs.db
+
+# Python virtual environments
+venv/
+env/
+.venv/
+
+# Streamlit cache folder
+.streamlit/
+
+# Temporary files
+*.log
+*.tmp
